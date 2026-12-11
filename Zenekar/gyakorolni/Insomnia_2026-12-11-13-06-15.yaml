@@ -1,0 +1,93 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1791281780752
+  modified: 1791281780752
+  description: ""
+collection:
+  - url: http://localhost:3000/api/zenekar
+    name: New Request
+    meta:
+      id: req_2d467e605e3a4899a93b942d266ef464
+      created: 1796990346680
+      modified: 1796990734145
+      isPrivate: false
+      description: ""
+      sortKey: -1796990346680
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/api/stilus
+    name: New Request
+    meta:
+      id: req_fd0f8475ee7e4889b58f044e16c381a0
+      created: 1796990688500
+      modified: 1796990712885
+      isPrivate: false
+      description: ""
+      sortKey: -1796990688500
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/api/ujzenekar
+    name: New Request
+    meta:
+      id: req_2a09070c629f44dfa5cf57ce743c5fbd
+      created: 1796990693275
+      modified: 1796990755046
+      isPrivate: false
+      description: ""
+      sortKey: -1796990693275
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+            "id": 1,
+            "nev": "asd",
+            "stilus_neve": "Rock",
+            "orszag": "Egyesült Királyság",
+            "varos": "London",
+            "aktiv_evek": "2000-2001",
+            "tagok": "Pali, Pali2",
+            "legsikeresebb_album": "asd",
+            "kep_url": "https://www.rockbook.hu/sites/default/files/queen.jpg"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1796990305022
+    modified: 1796990305022
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1796990304948
+    modified: 1796990304948
+    isPrivate: false

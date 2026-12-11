@@ -8,11 +8,12 @@ app.use(cors());
  
 const PORT = 3000;
 app.listen(PORT, () => {
-    console.log(`A szerver fut a ${PORT} porton`);
+    console.log(`A szerver fut a http://localhost:${PORT} címen`);
 });
 
 const db = mysql.createConnection({
     host: "localhost",
+    port: 3307,
     user: "root",
     password: "",
     database: "rock_zenekarok_70s"
@@ -20,7 +21,7 @@ const db = mysql.createConnection({
 
 db.connect((err) => {
     if (err) {
-        console.log(err);
+        console.log("Hiba:", err);
     } else {
         console.log("Sikeres kapcsolat");
     }

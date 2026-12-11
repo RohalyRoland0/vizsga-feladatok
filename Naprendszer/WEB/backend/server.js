@@ -8,9 +8,8 @@ app.use(cors());
  
 const PORT = 3000;
 app.listen(PORT, () => {
-    console.log(`A szerver fut a ${PORT} porton`);
+    console.log(`A szerver fut a http://localhost:${PORT} címen`);
 });
- 
  
 const connection = mysql.createConnection({
     host: "localhost",

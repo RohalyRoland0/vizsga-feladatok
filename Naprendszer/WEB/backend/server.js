@@ -93,16 +93,7 @@ app.post("/api/ujbolygo", (req, res) => {
  
     connection.query(
         sql,
-        [
-            req.body.neve,
-            req.body.tipus_id,
-            req.body.tomeg,
-            req.body.egyenlitori_sugar,
-            req.body.holdak_szama,
-            req.body.nap_tavolsag,
-            req.body.fold_tavolsag,
-            req.body.leiras
-        ],
+        [req.body.neve, req.body.tipus_id, req.body.tomeg, req.body.egyenlitori_sugar, req.body.holdak_szama, req.body.nap_tavolsag, req.body.fold_tavolsag, req.body.leiras],
         (err, result) => {
  
             if (err) {
@@ -112,17 +103,32 @@ app.post("/api/ujbolygo", (req, res) => {
             }
  
             res.status(201).json({
-                message: "Sikeres beszúrás!",
+                message: "Sikeres beszúrás",
                 result: result
             });
  
             if (!req.body.neve || req.body.neve.trim() === "") {
                 return res.status(400).json({
-                    error: "A név megadása kötelező!"
+                    error: "A név megadása kötelező"
                 });
             }
         }
     );
 });
- 
- 
+
+app.get("/api/tipusok", (req, res) => {
+
+    const sql = "SELECT * FROM tipusok";
+
+    connection.query(sql, (err, result) => {
+
+        if (err) {
+            return res.status(500).json({
+                error: err.message
+            });
+        }
+
+        res.status(200).json(result);
+    });
+
+});

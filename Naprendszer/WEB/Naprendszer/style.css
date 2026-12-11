@@ -1,11 +1,11 @@
-.start {
-    background-image: url('');
-    background-position: center;
-   
-    min-height: 100vh;
-    
-    
+.start{
+    background-image:url("img/solar-system.jpg");
+    background-position:center;
+    background-repeat:no-repeat;
+    background-size:cover;
+    min-height:100vh;
 }
+    
 .start h1{
     color:aliceblue;
     background-color: rgba(136, 178, 194, 0.2);
@@ -55,12 +55,12 @@
 }
 
 .container nav.navbar ul.navbar-nav li.nav-item a.active{
-    color: rgb(200, 200, 200);
-    
+    color: rgb(100,100,160) !important;
+    font-weight:bold;
 }
 
-.card-header {
-    color: rgb(200, 200, 200);    
+.card-header{
+    color: rgb(100,100,160);
 }
 
 .card-text {

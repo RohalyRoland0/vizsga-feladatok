@@ -1,0 +1,112 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1797242332380
+  modified: 1797242332380
+  description: ""
+collection:
+  - url: http://localhost:3000/api/tipusok
+    name: New Request
+    meta:
+      id: req_6fb30bae806d47bdacb4a9a00858a8f5
+      created: 1797242354042
+      modified: 1797243666331
+      isPrivate: false
+      description: ""
+      sortKey: -1797242354042
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/api/ujbolygo
+    name: New Request
+    meta:
+      id: req_497be853310142e0b07fcf4c5a171233
+      created: 1797242388097
+      modified: 1797242990279
+      isPrivate: false
+      description: ""
+      sortKey: -1797242403594.5
+    method: POST
+    body:
+      mimeType: application/json
+      text: >-
+        {
+            "bolygo_id": 0,
+            "neve": "K-3",
+            "tipus_id": 1,
+            "tomeg": 0.333,
+            "egyenlitori_sugar": 0.383,
+            "holdak_szama": 0,
+            "nap_tavolsag": 0.39,
+            "fold_tavolsag": 0.61,
+            "leiras": "...",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Mercury_in_true_color.jpg/600px-Mercury_in_true_color.jpg"
+          }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/api/bolygok
+    name: New Request
+    meta:
+      id: req_163f677369a8469ea3558fb4d8c5c540
+      created: 1797242417811
+      modified: 1797242586947
+      isPrivate: false
+      description: ""
+      sortKey: -1797242417811
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:3000/api/torles/14
+    name: New Request
+    meta:
+      id: req_713a20851fdf4ece9e9aa7bedd845af0
+      created: 1797243875549
+      modified: 1797243904741
+      isPrivate: false
+      description: ""
+      sortKey: -1797243875549
+    method: DELETE
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1797242344454
+    modified: 1797242344454
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1797242344442
+    modified: 1797242344442
+    isPrivate: false

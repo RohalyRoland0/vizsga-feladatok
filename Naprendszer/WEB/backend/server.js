@@ -47,35 +47,39 @@ app.get("/api/bolygok", (req, res) => {
     });
 });
  
-app.delete("/api/torles", (req, res) => {
- 
-    const sql = `DELETE FROM bolygok WHERE bolygo_id = ?`;
- 
+app.delete("/api/torles/:id", (req, res) => {
+
+    const sql = "DELETE FROM bolygok WHERE bolygo_id = ?";
+
     connection.query(
-        sql, [req.body.bolygo_id], (err, result) => {
- 
+        sql,
+        [req.params.id],
+        (err, result) => {
+
             if (err) {
                 return res.status(500).json({
                     error: "Adatbázis hiba történt."
                 });
             }
- 
-            if (result.affectedRows == 0) {
+
+            if (result.affectedRows === 0) {
                 return res.status(404).json({
                     message: "Nincs ilyen bolygó az adatbázisban."
                 });
             }
- 
+
             res.status(200).json({
                 message: "Sikeres törlés!",
-                result: result
+                result
             });
         }
     );
 });
  
 app.post("/api/ujbolygo", (req, res) => {
- 
+
+    const {neve, tipus_id, tomeg, egyenlitori_sugar, holdak_szama, nap_tavolsag, fold_tavolsag, leiras} = req.body;
+
     const sql = `
         INSERT INTO bolygok
         (
@@ -92,7 +96,7 @@ app.post("/api/ujbolygo", (req, res) => {
  
     connection.query(
         sql,
-        [req.body.neve, req.body.tipus_id, req.body.tomeg, req.body.egyenlitori_sugar, req.body.holdak_szama, req.body.nap_tavolsag, req.body.fold_tavolsag, req.body.leiras],
+        [neve, tipus_id, tomeg, egyenlitori_sugar, holdak_szama, nap_tavolsag, fold_tavolsag, leiras],
         (err, result) => {
  
             if (err) {
@@ -117,7 +121,7 @@ app.post("/api/ujbolygo", (req, res) => {
 
 app.get("/api/tipusok", (req, res) => {
 
-    const sql = "SELECT * FROM tipusok";
+    const sql = "SELECT * FROM bolygo_tipusok";
 
     connection.query(sql, (err, result) => {
 
